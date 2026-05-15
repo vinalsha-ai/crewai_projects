@@ -1,0 +1,17 @@
+### Planning
+1. **Objective**: Display the string "Hello, Vinal!" to the standard output.
+2. **Method**: Utilize Python's built-in `print()` function, which is the standard and most efficient way to output text to the console.
+3. **Execution**: Write a single-line script to handle the task.
+
+### Python Code
+```python
+# Program to print 'Hello, Vinal!'
+print("Hello, Vinal!")
+```
+
+### Execution and Output
+When running the script above in a Python environment, the output is as follows:
+
+```text
+Hello, Vinal!
+```
